@@ -16,7 +16,7 @@ import pandas as pd
 
 # Environment constants
 
-TELEGRAM_TOKEN = "7639593912:AAEbsmm0LaedNCllwVzboXu9Yf0NAh-SZ7A"
+TELEGRAM_TOKEN = "xxx"
 SLIPPAGE_RATE = 0.001
 TRANSACTION_FEE_RATE = 0.0005
 MIN_HEDGE_UNIT = 0.01
