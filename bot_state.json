@@ -1,0 +1,1134 @@
+{
+    "6205676645": {
+        "monitoring": {
+            "asset": "BTC",
+            "position_size": 1.3,
+            "risk_threshold": 0.26,
+            "exchange": "binance",
+            "entry_price": 117360.0
+        },
+        "hedge_history": {
+            "BTC": [
+                {
+                    "hedged": 1.05,
+                    "price": 108408.7,
+                    "adjusted_price": 108571.31305,
+                    "cost": 113999.8787025
+                },
+                {
+                    "hedged": 1.05,
+                    "price": 108393.6,
+                    "adjusted_price": 108556.1904,
+                    "cost": 113983.99992000002
+                },
+                {
+                    "hedged": 1.2,
+                    "price": 108394.8,
+                    "adjusted_price": 108557.3922,
+                    "cost": 130268.87064
+                },
+                {
+                    "hedged": 0.19999999999999996,
+                    "price": 108356.1,
+                    "adjusted_price": 108518.63415000001,
+                    "cost": 21703.726829999996
+                },
+                {
+                    "hedged": 1.2,
+                    "price": 108363.5,
+                    "adjusted_price": 108526.04525000001,
+                    "cost": 130231.2543
+                },
+                {
+                    "hedged": 1.05,
+                    "price": 108477.0,
+                    "adjusted_price": 108639.7155,
+                    "cost": 114071.70127500001
+                },
+                {
+                    "hedged": 1.2,
+                    "price": 108508.6,
+                    "adjusted_price": 108671.36290000001,
+                    "cost": 130405.63548
+                },
+                {
+                    "hedged": 1.2,
+                    "price": 108718.1,
+                    "adjusted_price": 108881.17715,
+                    "cost": 130657.41258
+                },
+                {
+                    "hedged": 1.2,
+                    "price": 108682.3,
+                    "adjusted_price": 108845.32345,
+                    "cost": 130614.38814,
+                    "timestamp": "2025-07-09T12:12:58.021731"
+                },
+                {
+                    "hedged": 1.35,
+                    "price": 108694.6,
+                    "adjusted_price": 108857.6419,
+                    "cost": 146957.81656500002,
+                    "timestamp": "2025-07-09T12:13:09.527142"
+                },
+                {
+                    "hedged": 0.75,
+                    "price": 108695.3,
+                    "adjusted_price": 108858.34295,
+                    "cost": 81643.7572125,
+                    "timestamp": "2025-07-09T12:13:22.396059"
+                },
+                {
+                    "hedged": 1.2,
+                    "price": 108842.0,
+                    "adjusted_price": 109005.263,
+                    "cost": 130806.3156,
+                    "timestamp": "2025-07-09T12:28:16.010100"
+                },
+                {
+                    "hedged": 1.2,
+                    "price": 108884.2,
+                    "adjusted_price": 109047.5263,
+                    "cost": 130857.03155999999,
+                    "timestamp": "2025-07-09T12:31:46.452205"
+                },
+                {
+                    "hedged": 0.1499999999999999,
+                    "price": 108884.2,
+                    "adjusted_price": 109047.5263,
+                    "cost": 16357.12894499999,
+                    "timestamp": "2025-07-09T12:31:59.543886"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 108864.8,
+                    "adjusted_price": 109028.0972,
+                    "cost": 32708.42915999998,
+                    "timestamp": "2025-07-09T12:32:07.675340"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 108832.9,
+                    "adjusted_price": 108996.14934999999,
+                    "cost": 32698.84480499998,
+                    "timestamp": "2025-07-09T12:33:55.912564"
+                },
+                {
+                    "hedged": 0.0011999999999999992,
+                    "price": 108861.4,
+                    "adjusted_price": 109024.69209999999,
+                    "cost": 130.8296305199999,
+                    "timestamp": "2025-07-09T12:35:57.291841"
+                },
+                {
+                    "hedged": 0.1499999999999999,
+                    "price": 109155.9,
+                    "adjusted_price": 109319.63385,
+                    "cost": 16397.94507749999,
+                    "timestamp": "2025-07-09T17:28:24.424887"
+                },
+                {
+                    "hedged": 0.0011999999999999992,
+                    "price": 109131.1,
+                    "adjusted_price": 109294.79665,
+                    "cost": 131.15375597999991,
+                    "timestamp": "2025-07-09T23:01:03.273457"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111370.3,
+                    "adjusted_price": 111537.35545,
+                    "cost": 33461.20663499998,
+                    "timestamp": "2025-07-10T14:09:10.889578"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111379.5,
+                    "adjusted_price": 111546.56925,
+                    "cost": 33463.97077499998,
+                    "timestamp": "2025-07-10T14:14:14.588765"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111357.5,
+                    "adjusted_price": 111357.5,
+                    "cost": 2227.1499999999987,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2227.15,
+                    "timestamp": "2025-07-10T14:18:58.889819"
+                },
+                {
+                    "hedged": 0.1499999999999999,
+                    "price": 111340.0,
+                    "adjusted_price": 111340.0,
+                    "cost": 1113.3999999999994,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.4999999999999997,
+                    "premium": 2226.8,
+                    "timestamp": "2025-07-10T14:21:33.053805"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111139.0,
+                    "adjusted_price": 111305.7085,
+                    "cost": 33391.712549999975,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-10T14:43:57.894800"
+                },
+                {
+                    "hedged": 0.07499999999999996,
+                    "price": 111191.8,
+                    "adjusted_price": 111358.5877,
+                    "cost": 8351.894077499996,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-10T14:50:15.125228"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111199.9,
+                    "adjusted_price": 111366.69985,
+                    "cost": 33410.00995499998,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-10T14:50:40.202008"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111118.6,
+                    "adjusted_price": 111285.2779,
+                    "cost": 33385.58336999998,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-10T15:01:10.980721"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111030.2,
+                    "adjusted_price": 111030.2,
+                    "cost": 2220.6039999999985,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2220.604,
+                    "timestamp": "2025-07-10T15:52:08.411575"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111016.3,
+                    "adjusted_price": 111016.3,
+                    "cost": 2220.3259999999987,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2220.326,
+                    "timestamp": "2025-07-10T15:55:26.803131"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111054.1,
+                    "adjusted_price": 111054.1,
+                    "cost": 2221.081999999999,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2221.0820000000003,
+                    "timestamp": "2025-07-10T16:10:09.387598"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111047.8,
+                    "adjusted_price": 111047.8,
+                    "cost": 2220.9559999999988,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2220.956,
+                    "timestamp": "2025-07-10T16:11:09.888150"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 110895.5,
+                    "adjusted_price": 110895.5,
+                    "cost": 2217.9099999999985,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2217.91,
+                    "timestamp": "2025-07-10T16:18:12.703487"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 110899.8,
+                    "adjusted_price": 110899.8,
+                    "cost": 2217.9959999999987,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2217.996,
+                    "timestamp": "2025-07-10T16:18:18.289135"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 110994.8,
+                    "adjusted_price": 110994.8,
+                    "cost": 2219.895999999999,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2219.896,
+                    "timestamp": "2025-07-10T16:23:04.659975"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111066.9,
+                    "adjusted_price": 111066.9,
+                    "cost": 2221.3379999999984,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2221.3379999999997,
+                    "timestamp": "2025-07-10T16:30:04.115375"
+                },
+                {
+                    "hedged": 0.1499999999999999,
+                    "price": 111104.7,
+                    "adjusted_price": 111104.7,
+                    "cost": 1111.0469999999993,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.4999999999999997,
+                    "premium": 2222.094,
+                    "timestamp": "2025-07-10T16:41:54.754867"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111104.7,
+                    "adjusted_price": 111104.7,
+                    "cost": 2222.0939999999987,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2222.094,
+                    "timestamp": "2025-07-10T16:42:02.989814"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111094.6,
+                    "adjusted_price": 111094.6,
+                    "cost": 2221.891999999999,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2221.8920000000003,
+                    "timestamp": "2025-07-10T17:05:48.954259"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111094.6,
+                    "adjusted_price": 111094.6,
+                    "cost": 2221.891999999999,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2221.8920000000003,
+                    "timestamp": "2025-07-10T17:06:09.028466"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111036.6,
+                    "adjusted_price": 111036.6,
+                    "cost": 2220.7319999999986,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2220.732,
+                    "timestamp": "2025-07-10T17:22:26.169754"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 111000.5,
+                    "adjusted_price": 111000.5,
+                    "cost": 2220.009999999999,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2220.01,
+                    "timestamp": "2025-07-10T17:26:32.431248"
+                },
+                {
+                    "hedged": 0.2999999999999998,
+                    "price": 110870.5,
+                    "adjusted_price": 110870.5,
+                    "cost": 2217.4099999999985,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.9999999999999994,
+                    "premium": 2217.41,
+                    "timestamp": "2025-07-10T17:38:53.436421"
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 110767.13,
+                    "adjusted_price": 110767.13,
+                    "cost": 2769.17825,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2215.3426,
+                    "timestamp": "2025-07-10T19:14:53.429206"
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 110826.31,
+                    "adjusted_price": 110826.31,
+                    "cost": 2770.65775,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2216.5262,
+                    "timestamp": "2025-07-10T19:24:05.855696"
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 111248.9,
+                    "adjusted_price": 111415.77335,
+                    "cost": 41780.91500625,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-10T20:56:47.171195"
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 111351.99,
+                    "adjusted_price": 111519.017985,
+                    "cost": 41819.631744375,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-10T20:58:23.072200"
+                },
+                {
+                    "hedged": 0.3,
+                    "price": 116643.09,
+                    "adjusted_price": 116643.09,
+                    "cost": 2332.8618,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.0,
+                    "premium": 2332.8618,
+                    "timestamp": "2025-07-11T10:14:39.174160",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -131.15988757535374,
+                        "gamma": 1.980139898986822e-05,
+                        "vega": 132.85978565778518
+                    }
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 117784.98,
+                    "adjusted_price": 117784.98,
+                    "cost": 2944.6245,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2355.6996,
+                    "timestamp": "2025-07-11T11:11:59.500531",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.44389131722494,
+                        "gamma": 1.9609430374748187e-05,
+                        "vega": 134.16043073367237
+                    }
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 118378.68,
+                    "adjusted_price": 118378.68,
+                    "cost": 2959.4669999999996,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2367.5735999999997,
+                    "timestamp": "2025-07-11T11:23:20.648984",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -133.11148015813689,
+                        "gamma": 1.9511083959553424e-05,
+                        "vega": 134.8366718615868
+                    }
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 118349.98,
+                    "adjusted_price": 118349.98,
+                    "cost": 2958.7495,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2366.9996,
+                    "timestamp": "2025-07-11T11:38:27.197039",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -133.07920830411265,
+                        "gamma": 1.9515815418820585e-05,
+                        "vega": 134.80398174811006
+                    }
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 118023.69,
+                    "adjusted_price": 118023.69,
+                    "cost": 2950.59225,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2360.4738,
+                    "timestamp": "2025-07-11T14:05:00.897048",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.7123099330479,
+                        "gamma": 1.956976912432672e-05,
+                        "vega": 134.43232818970145
+                    }
+                },
+                {
+                    "hedged": 0.348,
+                    "price": 117904.67,
+                    "adjusted_price": 117904.67,
+                    "cost": 2735.388344,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.16,
+                    "premium": 2358.0934,
+                    "timestamp": "2025-07-11T14:13:15.657782",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.57847731750917,
+                        "gamma": 1.958952401547036e-05,
+                        "vega": 134.2967610361822
+                    }
+                },
+                {
+                    "hedged": 0.3,
+                    "price": 118059.99,
+                    "adjusted_price": 118059.99,
+                    "cost": 2361.1998000000003,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.0,
+                    "premium": 2361.1998000000003,
+                    "timestamp": "2025-07-11T14:15:48.516908",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.7531276438869,
+                        "gamma": 1.956375199168751e-05,
+                        "vega": 134.47367491859367
+                    }
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 118033.45,
+                    "adjusted_price": 118033.45,
+                    "cost": 2950.83625,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2360.669,
+                    "timestamp": "2025-07-11T14:15:54.413356",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.72328461232584,
+                        "gamma": 1.9568150930953116e-05,
+                        "vega": 134.44344510634022
+                    }
+                },
+                {
+                    "hedged": 0.3,
+                    "price": 117964.76,
+                    "adjusted_price": 117964.76,
+                    "cost": 2359.2952,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.0,
+                    "premium": 2359.2952,
+                    "timestamp": "2025-07-11T14:26:02.332307",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.64604580908812,
+                        "gamma": 1.957954531930644e-05,
+                        "vega": 134.3652052493814
+                    }
+                },
+                {
+                    "hedged": 0.324,
+                    "price": 117964.75,
+                    "adjusted_price": 117964.75,
+                    "cost": 2548.0386000000003,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.08,
+                    "premium": 2359.295,
+                    "timestamp": "2025-07-11T14:26:06.470134",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.64603456453966,
+                        "gamma": 1.957954697908577e-05,
+                        "vega": 134.36519385909799
+                    }
+                },
+                {
+                    "hedged": 0.324,
+                    "price": 118076.77,
+                    "adjusted_price": 118076.77,
+                    "cost": 2550.4582320000004,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.08,
+                    "premium": 2361.5354,
+                    "timestamp": "2025-07-11T17:37:45.705582",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.77199599617006,
+                        "gamma": 1.9560971768630763e-05,
+                        "vega": 134.49278781420827
+                    }
+                },
+                {
+                    "hedged": 0.3,
+                    "price": 118065.24,
+                    "adjusted_price": 118065.24,
+                    "cost": 2361.3048000000003,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.0,
+                    "premium": 2361.3048000000003,
+                    "timestamp": "2025-07-11T17:37:51.746063",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.75903103181815,
+                        "gamma": 1.9562882051492105e-05,
+                        "vega": 134.47965481740036
+                    }
+                },
+                {
+                    "hedged": 0.336,
+                    "price": 118065.25,
+                    "adjusted_price": 118065.25,
+                    "cost": 2644.6616,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.12,
+                    "premium": 2361.305,
+                    "timestamp": "2025-07-11T17:37:57.540933",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.75904227636659,
+                        "gamma": 1.9562880394536987e-05,
+                        "vega": 134.47966620768383
+                    }
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 117800.48,
+                    "adjusted_price": 117800.48,
+                    "cost": 2945.0119999999997,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2356.0096,
+                    "timestamp": "2025-07-11T18:54:49.322792",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "theta": -132.4613203673077,
+                        "gamma": 1.960685019705444e-05,
+                        "vega": 134.1780856730065
+                    }
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 117503.55,
+                    "adjusted_price": 117679.805325,
+                    "cost": 44129.926996875,
+                    "fee": 44.129926996875,
+                    "total_cost": 44174.056923871874,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-11T19:01:35.974055"
+                },
+                {
+                    "hedged": 0.36,
+                    "price": 117783.22,
+                    "adjusted_price": 117959.89483,
+                    "cost": 42465.5621388,
+                    "fee": 42.4655621388,
+                    "total_cost": 42508.0277009388,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-11T20:59:14.109514"
+                },
+                {
+                    "hedged": 0.125,
+                    "price": 117790.02,
+                    "adjusted_price": 117966.70503,
+                    "cost": 14745.83812875,
+                    "fee": 14.74583812875,
+                    "total_cost": 14760.58396687875,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:11:28.528911"
+                },
+                {
+                    "hedged": 0.125,
+                    "price": 117808.85,
+                    "adjusted_price": 117985.56327500001,
+                    "cost": 14748.195409375001,
+                    "fee": 14.748195409375,
+                    "total_cost": 14762.943604784376,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:14:56.497188"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117808.84,
+                    "adjusted_price": 117985.55326,
+                    "cost": 13273.37474175,
+                    "fee": 13.27337474175,
+                    "total_cost": 13286.64811649175,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:15:04.654246"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117824.46,
+                    "adjusted_price": 118001.19669000001,
+                    "cost": 13275.134627625002,
+                    "fee": 13.275134627625002,
+                    "total_cost": 13288.409762252628,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:15:44.761563"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117824.46,
+                    "adjusted_price": 118001.19669000001,
+                    "cost": 13275.134627625002,
+                    "fee": 13.275134627625002,
+                    "total_cost": 13288.409762252628,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:27:31.138937"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117904.32,
+                    "adjusted_price": 118081.17648000001,
+                    "cost": 13284.132354000001,
+                    "fee": 13.284132354000002,
+                    "total_cost": 13297.416486354,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:30:32.851229"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117918.81,
+                    "adjusted_price": 118095.688215,
+                    "cost": 13285.7649241875,
+                    "fee": 13.2857649241875,
+                    "total_cost": 13299.050689111687,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:31:18.835670"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117881.15,
+                    "adjusted_price": 118057.971725,
+                    "cost": 13281.5218190625,
+                    "fee": 13.281521819062501,
+                    "total_cost": 13294.803340881563,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:33:55.685147"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117881.15,
+                    "adjusted_price": 118057.971725,
+                    "cost": 13281.5218190625,
+                    "fee": 13.281521819062501,
+                    "total_cost": 13294.803340881563,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:33:59.933328"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117890.81,
+                    "adjusted_price": 118067.646215,
+                    "cost": 13282.6101991875,
+                    "fee": 13.2826101991875,
+                    "total_cost": 13295.892809386687,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:36:28.852177"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117890.81,
+                    "adjusted_price": 118067.646215,
+                    "cost": 13282.6101991875,
+                    "fee": 13.2826101991875,
+                    "total_cost": 13295.892809386687,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:36:34.160344"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117890.78,
+                    "adjusted_price": 118067.61617,
+                    "cost": 13282.606819125,
+                    "fee": 13.282606819125,
+                    "total_cost": 13295.889425944124,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:39:26.475002"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117890.78,
+                    "adjusted_price": 118067.61617,
+                    "cost": 13282.606819125,
+                    "fee": 13.282606819125,
+                    "total_cost": 13295.889425944124,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:39:30.877453"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117909.35,
+                    "adjusted_price": 118086.21402500001,
+                    "cost": 13284.699077812502,
+                    "fee": 13.284699077812503,
+                    "total_cost": 13297.983776890314,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:41:03.033287"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117909.34,
+                    "adjusted_price": 118086.20401,
+                    "cost": 13284.697951125001,
+                    "fee": 13.284697951125,
+                    "total_cost": 13297.982649076126,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:41:08.123249"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117894.66,
+                    "adjusted_price": 118071.50199,
+                    "cost": 13283.043973875001,
+                    "fee": 13.283043973875001,
+                    "total_cost": 13296.327017848876,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:43:04.846634"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117894.65,
+                    "adjusted_price": 118071.491975,
+                    "cost": 13283.0428471875,
+                    "fee": 13.2830428471875,
+                    "total_cost": 13296.325890034688,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T14:43:08.957632"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 118042.57,
+                    "adjusted_price": 118219.63385500001,
+                    "cost": 13299.708808687501,
+                    "fee": 13.299708808687502,
+                    "total_cost": 13313.008517496188,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T15:55:05.044414"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 118040.12,
+                    "adjusted_price": 118217.18018,
+                    "cost": 13299.43277025,
+                    "fee": 13.29943277025,
+                    "total_cost": 13312.73220302025,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T15:55:09.851947"
+                },
+                {
+                    "hedged": 0.1125,
+                    "price": 117969.99,
+                    "adjusted_price": 118146.94498500001,
+                    "cost": 13291.531310812501,
+                    "fee": 13.291531310812502,
+                    "total_cost": 13304.822842123314,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T16:38:35.963137"
+                },
+                {
+                    "hedged": 0.125,
+                    "price": 117969.99,
+                    "adjusted_price": 118146.94498500001,
+                    "cost": 14768.368123125001,
+                    "fee": 14.768368123125,
+                    "total_cost": 14783.136491248126,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T16:38:42.787393"
+                },
+                {
+                    "hedged": 0.336,
+                    "price": 117601.99,
+                    "adjusted_price": 117778.392985,
+                    "cost": 39573.540042960005,
+                    "fee": 39.573540042960005,
+                    "total_cost": 39613.11358300297,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T19:47:20.364104"
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 117658.93,
+                    "adjusted_price": 117835.418395,
+                    "cost": 44188.281898125,
+                    "fee": 44.188281898125005,
+                    "total_cost": 44232.47018002313,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-12T19:47:48.604631"
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 117605.45,
+                    "adjusted_price": 117605.45,
+                    "cost": 2940.13625,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2352.109,
+                    "timestamp": "2025-07-12T19:51:21.728004",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "gamma": 1.9639365050693724e-05,
+                        "theta": -132.2420179390728,
+                        "vega": 133.95594097504937
+                    }
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 117698.99,
+                    "adjusted_price": 117698.99,
+                    "cost": 2942.4747500000003,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2353.9798,
+                    "timestamp": "2025-07-12T19:54:07.741070",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "gamma": 1.962375687761728e-05,
+                        "theta": -132.3471994451852,
+                        "vega": 134.06248568636002
+                    }
+                },
+                {
+                    "hedged": 0.6,
+                    "price": 117600.01,
+                    "adjusted_price": 117776.41001499999,
+                    "cost": 70665.84600899999,
+                    "timestamp": "2025-07-12T14:31:39.659375"
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 117563.8,
+                    "adjusted_price": 117563.8,
+                    "cost": 2939.0950000000003,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2351.2760000000003,
+                    "timestamp": "2025-07-12T20:04:08.939775",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "gamma": 1.9646322800905615e-05,
+                        "theta": -132.19518439481817,
+                        "vega": 133.90850044451605
+                    }
+                },
+                {
+                    "hedged": 0.375,
+                    "price": 117563.8,
+                    "adjusted_price": 117563.8,
+                    "cost": 2939.0950000000003,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.25,
+                    "premium": 2351.2760000000003,
+                    "timestamp": "2025-07-12T20:04:14.859868",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "gamma": 1.9646322800905615e-05,
+                        "theta": -132.19518439481817,
+                        "vega": 133.90850044451605
+                    }
+                },
+                {
+                    "hedged": 0.3,
+                    "price": 117378.91,
+                    "adjusted_price": 117378.91,
+                    "cost": 2347.5782,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.0,
+                    "premium": 2347.5782,
+                    "timestamp": "2025-07-12T20:30:52.597137",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "gamma": 1.9677268808349875e-05,
+                        "theta": -48799.73550529849,
+                        "vega": 133.69790549396848
+                    }
+                },
+                {
+                    "hedged": 0.13,
+                    "price": 117349.99,
+                    "adjusted_price": 117349.99,
+                    "cost": 1017.0332466666667,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 0.43333333333333335,
+                    "premium": 2346.9998,
+                    "timestamp": "2025-07-12T20:37:16.875918",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "gamma": 1.9682118119491167e-05,
+                        "theta": -48787.71214990345,
+                        "vega": 133.664964794256
+                    }
+                },
+                {
+                    "hedged": 0.325,
+                    "price": 117315.88,
+                    "adjusted_price": 117315.88,
+                    "cost": 2541.8440666666675,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.0833333333333335,
+                    "premium": 2346.3176000000003,
+                    "timestamp": "2025-07-12T20:38:10.721123",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "gamma": 1.968784076376623e-05,
+                        "theta": -48773.531076164676,
+                        "vega": 133.62611253743745
+                    }
+                },
+                {
+                    "hedged": 0.38480000000000003,
+                    "price": 117350.0,
+                    "adjusted_price": 117526.02500000001,
+                    "cost": 45224.01442000001,
+                    "timestamp": "2025-07-12T15:09:52.625688"
+                },
+                {
+                    "hedged": 0.325,
+                    "price": 117350.0,
+                    "adjusted_price": 117350.0,
+                    "cost": 2542.5833333333335,
+                    "method": "protective_put",
+                    "option_delta": -0.3,
+                    "contracts": 1.0833333333333335,
+                    "premium": 2347.0,
+                    "timestamp": "2025-07-12T20:40:22.392938",
+                    "greeks": {
+                        "delta": -0.46383151125241073,
+                        "gamma": 1.9682116442276163e-05,
+                        "theta": -48787.7163073569,
+                        "vega": 133.66497618453946
+                    }
+                }
+            ],
+            "ETH": [
+                {
+                    "hedged": 0.36,
+                    "price": 2983.5,
+                    "adjusted_price": 2987.97525,
+                    "cost": 1075.67109,
+                    "fee": 1.0756710900000002,
+                    "total_cost": 1076.74676109,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-11T21:04:30.409950"
+                },
+                {
+                    "hedged": 0.36,
+                    "price": 2960.31,
+                    "adjusted_price": 2964.750465,
+                    "cost": 1067.3101674,
+                    "fee": 1.0673101674,
+                    "total_cost": 1068.3774775673999,
+                    "method": "perpetual",
+                    "timestamp": "2025-07-11T22:19:29.254990"
+                }
+            ]
+        },
+        "portfolio": {
+            "BTC": {
+                "position_size": 1.3,
+                "strategy": "delta_neutral",
+                "exchange": "binance"
+            },
+            "ETH": {
+                "position_size": 1.5,
+                "strategy": "unhedged",
+                "exchange": "deribit"
+            },
+            "SOL": {
+                "position_size": 1.5,
+                "strategy": "unhedged",
+                "exchange": "bybit"
+            }
+        },
+        "strategy": {
+            "BTC": "covered_call"
+        },
+        "auto_hedge": false,
+        "value_history": [
+            100000,
+            105000,
+            98000,
+            95000,
+            99000,
+            97000,
+            110000
+        ],
+        "last_hedge": {
+            "asset": "BTC",
+            "size": 0.375,
+            "entry_price": 117835.418395
+        },
+        "pnl_series": [
+            8.99772637499973,
+            1.6325701874991865,
+            -4.243105125000693,
+            0.0,
+            1.0883801250005491,
+            0.0,
+            -0.003380062500764325,
+            0.0,
+            2.092258687501635,
+            -0.0011266875008004718,
+            -1.6539772499996617,
+            -0.0011266875008004718,
+            16.665961500001142,
+            -0.2760384375013018,
+            -7.901459437498488,
+            0.0,
+            -46.069000000001324,
+            19.160537760000675
+        ],
+        "portfolio_greeks": {
+            "delta": -0.42529923116484025,
+            "gamma": 0.0007560772611809281,
+            "theta": -1235.9128817407527,
+            "vega": 131.91327507584927
+        },
+        "var": 2974.08,
+        "drawdown": 0.05702306533227986
+    }
+}
